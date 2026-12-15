@@ -110,7 +110,9 @@ def make_root(out: Path) -> None:
         out.rmdir()
     out.mkdir(parents=True)
     for relative in DIRS:
-        (out / relative).mkdir(parents=True, exist_ok=True)
+        marker = out / relative / ".gitkeep"
+        marker.parent.mkdir(parents=True, exist_ok=True)
+        marker.write_text("", encoding="utf-8")
     for relative, content in sorted(FILES.items()):
         write_file(out / relative, content)
     for relative, target in LINKS:
