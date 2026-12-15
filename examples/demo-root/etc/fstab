@@ -1,0 +1,7 @@
+# /etc/fstab: synthetic example for mountmap
+UUID=1111-2222 / ext4 defaults 0 1
+/dev/sdb1 /data ext4 defaults,nofail 0 2
+/dev/sdc1 /media/usb vfat defaults 0 2
+server:/export /mnt/nfs nfs4 defaults 0 0
+/dev/sdd1 /srv/app ext4 defaults,nofail 0 1
+bad line

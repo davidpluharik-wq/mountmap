@@ -1,0 +1,5 @@
+[Mount]
+What=/dev/sde1
+Where=/data
+Type=ext4
+Options=defaults,nofail

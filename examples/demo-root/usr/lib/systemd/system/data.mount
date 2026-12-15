@@ -1,0 +1,5 @@
+[Mount]
+What=/dev/sdz1
+Where=/srv/shadowed
+Type=ext4
+Options=defaults

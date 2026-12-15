@@ -1,0 +1,5 @@
+[Mount]
+What=/dev/sdf1
+Where=/legacy
+Type=ext4
+Options=defaults

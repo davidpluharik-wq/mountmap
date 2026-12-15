@@ -1,0 +1,5 @@
+[Mount]
+What=/dev/vg/archive
+Where=/srv/archive
+Type=xfs
+Options=defaults,nofail
