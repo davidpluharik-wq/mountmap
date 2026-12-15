@@ -1,5 +1,7 @@
 # mountmap
 
+[![CI](https://github.com/davidpluharik-wq/mountmap/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/davidpluharik-wq/mountmap/actions/workflows/ci.yml)
+
 Audit the mount configuration of a staged Linux root before you boot or image it.
 `mountmap` reads `/etc/fstab` and systemd `.mount`/`.automount` units inside `--root`,
 merges them into one table and reports boot hazards: duplicate targets, network mounts
